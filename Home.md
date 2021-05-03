@@ -19,5 +19,5 @@
 #### 3. [회고](https://github.com/asas0409/OSSL8/wiki/%ED%9A%8C%EA%B3%A0)
 
 ### Contributor
-1. 이동규 (dglee)
-2. 이찬주 (cjlee)
+1. 이동규 (dglee) - Repo Contributor
+2. 이찬주 (cjlee) - Repo 소유자
